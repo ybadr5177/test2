@@ -20,7 +20,7 @@ namespace test1.Controllers
 
         public IActionResult Privacy()
         {
-            var ss = "test22";
+            var ss = "test22uis";
 
             return View();
         }

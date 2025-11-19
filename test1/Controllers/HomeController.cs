@@ -14,7 +14,7 @@ namespace test1.Controllers
         }
 
         public IActionResult Index()
-        { var ss = "test2200";
+        { var ss = "test2266";
             return View();
         }
 
